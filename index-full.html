@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en-US" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Controversia Studios — Independent Video Game Studio</title>
+  <meta name="description" content="Controversia Studios is an independent video game studio based in Corozal, Puerto Rico. Built on the collision of ideas that shapes better, more deliberate games." />
+  <link rel="canonical" href="https://controversiastudios.com/" />
+
+  <!-- Open Graph / Social Sharing Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Controversia Studios" />
+  <meta property="og:title" content="Controversia Studios — Independent Video Game Studio" />
+  <meta property="og:description" content="Independent video game studio based in Corozal, Puerto Rico. Built on the collision of ideas that shapes better, more deliberate games." />
+  <meta property="og:url" content="https://controversiastudios.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Structured Data (JSON-LD) for Google Sitelinks (Games, Studio, Contact) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://controversiastudios.com/#organization",
+          "name": "Controversia Studios",
+          "url": "https://controversiastudios.com/",
+          "email": "contact@controversiastudios.com",
+          "description": "Independent video game studio based in Corozal, Puerto Rico.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Corozal",
+            "addressRegion": "PR",
+            "addressCountry": "US"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://controversiastudios.com/#website",
+          "url": "https://controversiastudios.com/",
+          "name": "Controversia Studios",
+          "publisher": { "@id": "https://controversiastudios.com/#organization" }
+        },
+        {
+          "@type": "SiteNavigationElement",
+          "@id": "https://controversiastudios.com/#navigation",
+          "name": ["Games", "Studio", "Contact"],
+          "url": [
+            "https://controversiastudios.com/#games",
+            "https://controversiastudios.com/#studio",
+            "https://controversiastudios.com/#contact"
+          ]
+        }
+      ]
+    }
+  </script>
+  <!-- Google Fonts: Game-Studio Geometric Display, Clean UI Sans, Technical Monospace -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+
+  <!-- Studio Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body class="font-sans text-[var(--text-primary)] bg-[var(--bg-obsidian)]">
+
+  <!-- ========================================================================
+       1. MINIMAL FIXED HEADER
+       ======================================================================== -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-[var(--bg-header)] md:backdrop-blur-md border-b border-[var(--hairline)]">
+    <div class="max-w-5xl mx-auto px-5 sm:px-10 h-16 sm:h-20 flex items-center justify-between gap-3">
+      <!-- Studio Wordmark with Static Venn Diagram in the Second "O" -->
+      <a href="#hero" class="inline-flex items-center group focus:outline-none py-2" aria-label="Controversia Studios">
+        <span class="inline-flex items-baseline font-display font-semibold text-sm sm:text-base tracking-[0.2em] uppercase text-[var(--text-primary)] group-hover:text-white transition-colors whitespace-nowrap leading-none">
+          <span>CONTR</span><span class="sr-only">O</span><svg class="venn-o -ml-[0.02em] mr-[0.14em]" viewBox="1.65 1.45 28.7 21.1" fill="none" aria-hidden="true">
+            <!-- Common Ground (Solid Purple Intersection) -->
+            <path d="M 16 3.293 A 9.5 9.5 0 0 1 16 20.707 A 9.5 9.5 0 0 1 16 3.293 Z" fill="#9333EA" fill-opacity="0.78"/>
+            <!-- Opposing Idea I (Solid Blue) -->
+            <circle cx="12.2" cy="12" r="9.5" stroke="#3B82F6" stroke-width="1.4"/>
+            <!-- Opposing Idea II (Solid Red) -->
+            <circle cx="19.8" cy="12" r="9.5" stroke="#EF4444" stroke-width="1.4"/>
+          </svg><span>VERSIA</span>
+        </span>
+      </a>
+
+      <!-- Right Nav Cluster -->
+      <div class="flex items-center gap-3 sm:gap-8">
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-7 font-mono text-[11px] tracking-[0.2em] uppercase text-[var(--text-secondary)]">
+          <a href="#games" data-i18n="nav.games" class="studio-link py-1 hover:text-[var(--text-primary)] transition-colors">Games</a>
+          <a href="#studio" data-i18n="nav.studio" class="studio-link py-1 hover:text-[var(--text-primary)] transition-colors">Studio</a>
+          <a href="#contact" data-i18n="nav.contact" class="studio-link py-1 hover:text-[var(--text-primary)] transition-colors">Contact</a>
+        </nav>
+
+        <!-- EN (US) / ES (PR) Switcher -->
+        <div role="group" aria-label="Language switcher"
+          class="flex items-center gap-0.5 font-mono text-[10px] tracking-[0.18em] uppercase border-l border-[var(--hairline)] pl-3 sm:pl-6">
+          <button type="button" data-lang-btn="en-US" aria-pressed="true"
+            class="lang-btn px-2 py-1.5 rounded transition-colors text-[var(--accent)] hover:text-[var(--text-primary)] focus:outline-none">
+            EN
+          </button>
+          <span class="text-[var(--text-secondary)] opacity-35" aria-hidden="true">/</span>
+          <button type="button" data-lang-btn="es-PR" aria-pressed="false"
+            class="lang-btn px-2 py-1.5 rounded transition-colors text-[var(--text-secondary)] hover:text-[var(--text-primary)] focus:outline-none">
+            ES
+          </button>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer"
+          aria-label="Toggle navigation menu"
+          class="md:hidden w-10 h-10 rounded-lg border border-[var(--hairline)] bg-[var(--pill-bg)] flex items-center justify-center text-[var(--text-primary)] hover:border-[var(--hairline-accent)] hover:text-[var(--accent)] transition-colors focus:outline-none">
+          <svg id="mobile-menu-icon-open" class="w-4 h-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="17" y2="6"/>
+            <line x1="3" y1="10" x2="17" y2="10"/>
+            <line x1="3" y1="14" x2="17" y2="14"/>
+          </svg>
+          <svg id="mobile-menu-icon-close" class="w-4 h-4 hidden" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="4" x2="16" y2="16"/>
+            <line x1="16" y1="4" x2="4" y2="16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Collapsible Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="hidden md:hidden border-t border-[var(--hairline)] bg-[var(--bg-obsidian)]/95">
+      <nav aria-label="Mobile navigation" class="px-5 py-4 flex flex-col gap-1 font-mono text-xs tracking-[0.22em] uppercase">
+        <a href="#games" data-mobile-nav-link data-i18n="nav.games" class="py-3 px-3 rounded-lg text-[var(--text-secondary)] hover:text-[var(--accent)] hover:bg-white/[0.03] transition-colors">Games</a>
+        <a href="#studio" data-mobile-nav-link data-i18n="nav.studio" class="py-3 px-3 rounded-lg text-[var(--text-secondary)] hover:text-[var(--accent)] hover:bg-white/[0.03] transition-colors">Studio</a>
+        <a href="#contact" data-mobile-nav-link data-i18n="nav.contact" class="py-3 px-3 rounded-lg text-[var(--text-secondary)] hover:text-[var(--accent)] hover:bg-white/[0.03] transition-colors">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         2. FULL-BLEED DARK HERO WITH LOOPING BACKGROUND VIDEO
+         ====================================================================== -->
+    <section id="hero" class="relative min-h-screen min-h-[100svh] bg-[var(--bg-obsidian)] text-[var(--text-primary)] flex flex-col items-center justify-center px-4 sm:px-10 pt-20 pb-24 overflow-hidden">
+      <!-- Looping Background Video Stage + Procedural Fallback Canvas -->
+      <div id="hero-reel-stage" class="hero-reel-fallback absolute inset-0 z-0 overflow-hidden pointer-events-none" aria-hidden="true">
+        <canvas id="hero-reel-fallback-canvas" class="absolute inset-0 w-full h-full opacity-90"></canvas>
+        <!-- src assigned once in HeroVideoModule.init() after listeners are bound -->
+        <video id="hero-bg-video" class="hero-reel-video" autoplay muted playsinline loop preload="metadata"></video>
+        <!-- Cinematic Scrim for Razor-Sharp Title Legibility -->
+        <div class="hero-reel-scrim absolute inset-0"></div>
+      </div>
+
+      <!-- Subtle Radial Vignette for Editorial Contrast -->
+      <div class="hero-vignette pointer-events-none absolute inset-0 z-[1]" aria-hidden="true"></div>
+
+      <!-- Centered Hero Content -->
+      <div class="relative z-10 text-center w-full max-w-5xl mx-auto">
+        <!-- Studio Discipline Eyebrow -->
+        <p data-i18n="hero.eyebrow" class="font-mono text-[10px] sm:text-[11px] tracking-[0.26em] sm:tracking-[0.3em] uppercase text-[var(--text-secondary)] mb-5 sm:mb-8">
+          Independent Game Studio &middot; Puerto Rico
+        </p>
+
+        <!-- Static Studio Title with Venn Diagram as the Second "O" -->
+        <div class="py-1">
+          <h1 class="hero-title-shadow font-display font-semibold uppercase leading-none select-none">
+            <span class="inline-flex items-baseline justify-center pl-[0.12em] sm:pl-[0.16em] text-[1.75rem] sm:text-5xl md:text-6xl lg:text-[4.65rem] tracking-[0.12em] sm:tracking-[0.16em] text-[var(--text-primary)] whitespace-nowrap">
+              <span>CONTR</span><span class="sr-only">O</span><svg class="venn-o venn-hero-glow -ml-[0.02em] mr-[0.08em] sm:mr-[0.11em]" viewBox="1.65 1.45 28.7 21.1" fill="none" aria-hidden="true">
+                <!-- Common Ground (Solid Purple Intersection) -->
+                <path d="M 16 3.293 A 9.5 9.5 0 0 1 16 20.707 A 9.5 9.5 0 0 1 16 3.293 Z" fill="#9333EA" fill-opacity="0.78"/>
+                <!-- Opposing Idea I (Solid Blue) -->
+                <circle cx="12.2" cy="12" r="9.5" stroke="#3B82F6" stroke-width="1.25"/>
+                <!-- Opposing Idea II (Solid Red) -->
+                <circle cx="19.8" cy="12" r="9.5" stroke="#EF4444" stroke-width="1.25"/>
+              </svg><span>VERSIA</span>
+            </span>
+            <span class="block font-display font-medium pl-[0.42em] sm:pl-[0.52em] text-xs sm:text-xl md:text-2xl tracking-[0.42em] sm:tracking-[0.52em] text-[var(--text-secondary)] mt-3.5 sm:mt-4 whitespace-nowrap">STUDIOS</span>
+          </h1>
+
+          <!-- Minimal Opposing Hairline -->
+          <div class="hero-tension-rule" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- Subtle Bottom Scroll Cue -->
+      <div class="absolute bottom-6 sm:bottom-8 inset-x-0 z-10 px-5 sm:px-10 flex justify-center">
+        <a href="#games" data-i18n-html="hero.scrollCue"
+          class="studio-link font-mono text-[10px] tracking-[0.22em] uppercase text-[var(--text-secondary)] hover:text-white transition-colors py-1.5 px-2 whitespace-nowrap">
+          Explore Games &#8595;
+        </a>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. GAMES SECTION (Data-Driven Cards)
+         ====================================================================== -->
+    <section id="games" aria-labelledby="games-heading" class="relative py-20 sm:py-28 px-5 sm:px-10 border-t border-[var(--hairline)]">
+      <div class="max-w-5xl mx-auto">
+        <!-- Section Header -->
+        <div class="reveal flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12 sm:mb-16">
+          <div>
+            <p class="font-mono text-[10px] tracking-[0.26em] uppercase text-[var(--accent)] mb-2.5">01 / <span data-i18n="games.kicker">In Development</span></p>
+            <h2 id="games-heading" data-i18n="games.heading" class="font-display font-semibold text-3xl sm:text-5xl tracking-[0.04em] uppercase text-[var(--text-primary)]">
+              Games
+            </h2>
+          </div>
+          <!-- <p data-i18n="games.subtitle" class="font-sans font-normal text-sm text-[var(--text-secondary)] max-w-md leading-relaxed">
+            Original titles built around tight mechanics, high-stakes tension, and unforgettable player moments.
+          </p> -->
+        </div>
+
+        <!-- Project Cards Container (Populated once by ProjectsModule; localized in-place) -->
+        <div id="projects-container" class="space-y-10"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. STUDIO SECTION (Minimalist Editorial + Dynamic Team)
+         ====================================================================== -->
+    <section id="studio" aria-labelledby="studio-heading" class="relative py-20 sm:py-28 px-5 sm:px-10 border-t border-[var(--hairline)] bg-[var(--bg-surface)]/40">
+      <div class="max-w-5xl mx-auto">
+        <!-- Section Header -->
+        <div class="reveal mb-12 sm:mb-14">
+          <p class="font-mono text-[10px] tracking-[0.26em] uppercase text-[var(--accent)] mb-2.5">02 / <span data-i18n="studio.kicker">About</span></p>
+          <h2 id="studio-heading" data-i18n="studio.heading" class="font-display font-semibold text-3xl sm:text-5xl tracking-[0.04em] uppercase text-[var(--text-primary)]">
+            Studio
+          </h2>
+        </div>
+
+        <!-- Editorial Two-Column Narrative -->
+        <div class="reveal grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <!-- Left Column: Studio Philosophy -->
+          <div class="lg:col-span-7 space-y-5 font-sans font-normal text-sm sm:text-base text-[var(--text-secondary)] leading-[1.8]">
+            <p data-i18n="studio.p1" class="text-[var(--text-primary)] text-base sm:text-lg font-medium leading-[1.7]">
+              Controversia Studios is an independent game studio based in Corozal, Puerto Rico.
+            </p>
+            <p data-i18n="studio.p2">
+              We build focused, atmospheric games where gameplay systems and worldbuilding constantly push against each other—creating tense, responsive experiences that stay with players long after the credits roll.
+            </p>
+          </div>
+
+          <!-- Right Column: On the Name + Venn Mark -->
+          <div class="lg:col-span-5 lg:pl-8 lg:border-l border-[var(--hairline)] space-y-6">
+            <div>
+              <p data-i18n="studio.nameKicker" class="font-mono text-[10px] tracking-[0.24em] uppercase text-[var(--accent)] mb-2.5">
+                On the Name
+              </p>
+              <p data-i18n="studio.nameCopy" class="font-sans font-normal text-xs sm:text-sm text-[var(--text-secondary)] leading-[1.8]">
+                To us, controversia is the productive collision of ideas—challenging conventions, pitting opposing perspectives against one another, and using creative friction to forge stronger mechanics, worlds, and games.
+              </p>
+            </div>
+
+            <!-- Venn Common-Ground Mark & Corozal Coordinates -->
+            <div class="pt-5 border-t border-[var(--hairline)] flex items-center gap-4">
+              <svg class="w-11 h-8 shrink-0" viewBox="1.65 1.45 28.7 21.1" fill="none" aria-hidden="true">
+                <!-- Common Ground (Solid Purple Intersection) -->
+                <path d="M 16 3.293 A 9.5 9.5 0 0 1 16 20.707 A 9.5 9.5 0 0 1 16 3.293 Z" fill="#9333EA" fill-opacity="0.78"/>
+                <!-- Opposing Idea I (Solid Blue) -->
+                <circle cx="12.2" cy="12" r="9.5" stroke="#3B82F6" stroke-width="1.25"/>
+                <!-- Opposing Idea II (Solid Red) -->
+                <circle cx="19.8" cy="12" r="9.5" stroke="#EF4444" stroke-width="1.25"/>
+              </svg>
+              <div class="flex flex-col">
+                <span class="font-mono text-[10px] tracking-[0.2em] uppercase text-[var(--text-primary)]">Corozal, Puerto Rico</span>
+                <span class="font-mono text-[10px] tracking-[0.16em] text-[var(--text-secondary)] mt-0.5">18.3411&deg; N, 66.3168&deg; W</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Compact Team Area (Auto-hides if CONFIG.team is empty) -->
+        <div id="team-section" class="hidden reveal mt-16 sm:mt-20 pt-12 sm:pt-14 border-t border-[var(--hairline)]">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-8">
+            <div>
+              <p data-i18n="studio.teamKicker" class="font-mono text-[10px] tracking-[0.24em] uppercase text-[var(--accent)] mb-1.5">
+                Crew
+              </p>
+              <h3 data-i18n="studio.teamHeading" class="font-display font-semibold text-2xl sm:text-3xl tracking-[0.04em] uppercase text-[var(--text-primary)]">
+                The Team
+              </h3>
+            </div>
+          </div>
+
+          <div id="team-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. CONTACT SECTION
+         ====================================================================== -->
+    <section id="contact" aria-labelledby="contact-heading" class="relative py-20 sm:py-28 px-5 sm:px-10 border-t border-[var(--hairline)]">
+      <div class="max-w-5xl mx-auto">
+        <div class="reveal max-w-2xl">
+          <p class="font-mono text-[10px] tracking-[0.26em] uppercase text-[var(--accent)] mb-2.5">03 / <span data-i18n="contact.kicker">Inquiries</span></p>
+          <h2 id="contact-heading" data-i18n="contact.heading" class="font-display font-semibold text-3xl sm:text-5xl tracking-[0.04em] uppercase text-[var(--text-primary)] mb-5">
+            Contact
+          </h2>
+          <p data-i18n="contact.copy" class="font-sans font-normal text-sm sm:text-base text-[var(--text-secondary)] leading-[1.8] mb-8">
+            For press, publishing, collaborations, or general inquiries, reach out directly by email or follow our studio channels.
+          </p>
+
+          <!-- One-Click Copyable Email -->
+          <div class="mb-8">
+            <button id="copy-email-btn" type="button" data-i18n-title="contact.copyTitle" title="Click to copy email address"
+              class="email-hover-trigger group inline-flex flex-wrap items-center gap-3 text-left focus:outline-none py-1">
+              <span id="studio-email" class="email-hover-text font-display font-medium text-xl sm:text-3xl tracking-[0.01em] text-[var(--text-primary)] transition-colors break-all sm:break-normal">
+                contact@controversiastudios.com
+              </span>
+              <span id="copy-status" data-i18n="contact.copied" role="status" aria-live="polite"
+                class="hidden font-mono text-[10px] tracking-[0.2em] uppercase px-2.5 py-1 rounded-full bg-[var(--accent-tint)] text-[var(--text-primary)] border border-[var(--hairline-accent)]">
+                Copied
+              </span>
+            </button>
+            <p data-i18n="contact.copyHint" class="font-mono text-[10px] tracking-[0.2em] uppercase text-[var(--text-secondary)] opacity-75 mt-2">
+              Click email address to copy
+            </p>
+          </div>
+
+          <!-- Studio Channels (Populated from CONFIG.studioChannels) -->
+          <div id="studio-channels" class="flex flex-wrap items-center gap-2.5"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       6. MINIMAL FOOTER
+       ======================================================================== -->
+  <footer class="border-t border-[var(--hairline)] py-8 px-5 sm:px-10 pb-[max(2rem,env(safe-area-inset-bottom))]">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left font-mono text-[10px] tracking-[0.18em] uppercase text-[var(--text-secondary)]">
+      <p>2026 Controversia Studios&trade;</p>
+      <p class="opacity-70">18.3411&deg; N, 66.3168&deg; W</p>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       7. PLAYABLE TEASER MODAL (Accessible Lightbox)
+       ======================================================================== -->
+  <div id="teaser-modal" role="dialog" aria-modal="true" aria-labelledby="modal-headline"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-[var(--modal-backdrop)] md:backdrop-blur-md">
+    <div class="relative w-full max-w-3xl rounded-2xl overflow-hidden border border-[var(--hairline)] bg-[var(--bg-surface)] shadow-2xl">
+      <!-- Modal Top Bar -->
+      <div class="flex items-center justify-between px-5 py-3.5 border-b border-[var(--hairline)]">
+        <span id="modal-project-title" class="font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--text-primary)]">
+          Misterios del Ayer
+        </span>
+        <button id="modal-close-btn" type="button" aria-label="Close teaser modal"
+          class="w-9 h-9 rounded-lg border border-[var(--hairline)] flex items-center justify-center text-[var(--text-secondary)] hover:text-white hover:border-[var(--hairline-accent)] transition-colors focus:outline-none">
+          &#10005;
+        </button>
+      </div>
+
+      <!-- 16:9 Cinema Media Container -->
+      <div id="modal-media-container" class="aspect-video min-h-[240px] w-full bg-[#080808] flex flex-col items-center justify-center px-5 py-6 sm:px-8 text-center relative">
+        <span class="pointer-events-none absolute top-4 left-4 w-3 h-3 border-t border-l border-white/35" aria-hidden="true"></span>
+        <span class="pointer-events-none absolute top-4 right-4 w-3 h-3 border-t border-r border-white/35" aria-hidden="true"></span>
+        <span class="pointer-events-none absolute bottom-4 left-4 w-3 h-3 border-b border-l border-white/35" aria-hidden="true"></span>
+        <span class="pointer-events-none absolute bottom-4 right-4 w-3 h-3 border-b border-r border-white/35" aria-hidden="true"></span>
+
+        <p id="modal-status-label" class="font-mono text-[10px] tracking-[0.26em] uppercase text-[#D4D4D4] mb-3">
+          In Production
+        </p>
+        <p id="modal-headline" class="font-display font-semibold text-2xl sm:text-3xl tracking-[0.02em] text-[#F5F5F5] mb-3">
+          Reveal Trailer Coming Soon
+        </p>
+        <p id="modal-copy" class="font-sans font-normal text-xs sm:text-sm text-[#8A8A8A] max-w-md leading-relaxed">
+          Footage from Misterios del Ayer is currently under wraps. Follow its dedicated channels for the first gameplay look and development updates.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       JAVASCRIPT MODULES
+       ======================================================================== -->
+  <script defer src="js/config.js"></script>
+  <script defer src="js/icons.js"></script>
+  <script defer src="js/modules/scroll-reveal.js"></script>
+  <script defer src="js/modules/localization.js"></script>
+  <script defer src="js/modules/mobile-nav.js"></script>
+  <script defer src="js/modules/projects.js"></script>
+  <script defer src="js/modules/team.js"></script>
+  <script defer src="js/modules/teaser-modal.js"></script>
+  <script defer src="js/modules/email-copy.js"></script>
+  <script defer src="js/modules/hero-video.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>
