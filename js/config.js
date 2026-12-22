@@ -16,7 +16,7 @@
 
     // Replace `src` with your own looping showreel (e.g., "assets/videos/studio-showreel.mp4")
     heroVideo: {
-      src: 'assets/videos/puerto-rico.mp4',
+      src: 'assets/videos/screensaver-game.mp4',
       fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-stars-in-space-1610-large.mp4',
     },
 

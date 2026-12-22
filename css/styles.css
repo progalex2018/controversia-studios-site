@@ -146,7 +146,7 @@ a, button, [role="button"] {
   object-fit: cover;
   opacity: 0;
   transform: scale(1.03);
-  filter: grayscale(100%) brightness(0.62) contrast(1.12);
+  filter: grayscale(100%) brightness(0.6) contrast(1.00);
   transition: opacity 1.1s cubic-bezier(0.22, 1, 0.36, 1),
               transform 7.5s ease-out;
 }
@@ -176,11 +176,11 @@ a, button, [role="button"] {
 /* Static Venn Diagram Second "O" Mark (Only Color Element on Site: Blue + Red -> Purple) */
 .venn-o {
   display: inline-block;
-  height: 0.72em;
+  height: 0.725em;
   width: auto;
   flex-shrink: 0;
   vertical-align: baseline;
-  transform: translateY(0.015em);
+  transform: translateY(0.012em);
   overflow: visible;
 }
 .venn-hero-glow {
