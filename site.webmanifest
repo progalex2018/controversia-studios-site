@@ -1,0 +1,16 @@
+{
+  "name": "Controversia Studios",
+  "short_name": "Controversia",
+  "description": "Independent video game studio based in Corozal, Puerto Rico.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "icons": [
+    {
+      "src": "assets/icons/favicon.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}

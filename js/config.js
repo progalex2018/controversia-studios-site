@@ -187,6 +187,13 @@
           'comingSoon.badge': 'Coming Soon',
           'comingSoon.copy':
             'Our website is currently in development. Original games are taking shape in Corozal, Puerto Rico—follow our channels or reach out directly for inquiries.',
+          'nav.skip': 'Skip to content',
+          'footer.backToTop': 'Top &#8593;',
+          'notFound.metaTitle': '404 — Controversia Studios',
+          'notFound.kicker': 'Error 404',
+          'notFound.heading': 'Page Not Found',
+          'notFound.copy': 'The page you are looking for does not exist or has been moved.',
+          'notFound.cta': 'Return to Studio &#8594;',
         },
         'es-PR': {
           metaTitle: 'Controversia Studios — Estudio Independiente de Videojuegos',
@@ -227,6 +234,13 @@
           'comingSoon.badge': 'Próximamente',
           'comingSoon.copy':
             'Nuestro sitio web está actualmente en desarrollo. Juegos originales toman forma en Corozal, Puerto Rico—sigue nuestros canales o escríbenos directamente para consultas.',
+          'nav.skip': 'Ir al contenido',
+          'footer.backToTop': 'Arriba &#8593;',
+          'notFound.metaTitle': '404 — Controversia Studios',
+          'notFound.kicker': 'Error 404',
+          'notFound.heading': 'Página No Encontrada',
+          'notFound.copy': 'La página que buscas no existe o fue movida.',
+          'notFound.cta': 'Volver al Estudio &#8594;',
         },
       },
     },

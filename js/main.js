@@ -11,6 +11,7 @@
       if (ns.ProjectsModule) ns.ProjectsModule.init();
       if (ns.TeamModule) ns.TeamModule.init();
       if (ns.ScrollRevealModule) ns.ScrollRevealModule.init();
+      if (ns.SectionNavModule) ns.SectionNavModule.init();
       if (ns.TeaserModalModule) ns.TeaserModalModule.init();
       if (ns.EmailCopyModule) ns.EmailCopyModule.init();
       if (ns.HeroVideoModule) ns.HeroVideoModule.init();

@@ -223,3 +223,41 @@ a, button, [role="button"] {
     transition: none;
   }
 }
+
+/* ------------------------------------------------------------------------
+   06. ACCESSIBILITY, SECTION ANCHORS & ACTIVE NAV
+   ------------------------------------------------------------------------ */
+section[id] {
+  scroll-margin-top: 4.5rem;
+}
+@media (min-width: 640px) {
+  section[id] {
+    scroll-margin-top: 5.25rem;
+  }
+}
+
+.skip-link {
+  position: fixed;
+  top: -100%;
+  left: 1rem;
+  z-index: 60;
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--hairline-accent);
+  transition: top 0.2s ease;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+
+:focus-visible {
+  outline: 1.5px solid var(--hairline-accent);
+  outline-offset: 3px;
+}
+
+.studio-link.is-active {
+  color: var(--text-primary);
+}
+.studio-link.is-active::after {
+  transform: scaleX(1);
+}

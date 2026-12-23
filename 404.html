@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en-US" data-meta-title-key="notFound.metaTitle">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Controversia Studios</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#080808" />
+
+  <!-- Tab Icon / Favicon (Drop your square logo PNG into assets/icons/favicon.png) -->
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png" />
+
+  <!-- Google Fonts: Game-Studio Geometric Display, Clean UI Sans, Technical Monospace -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+
+  <!-- Studio Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body class="font-sans text-[var(--text-primary)] bg-[var(--bg-obsidian)] min-h-screen min-h-[100svh] flex flex-col px-5 sm:px-10">
+
+  <!-- Minimal Floating Language Switcher -->
+  <div role="group" aria-label="Language switcher"
+    class="fixed top-5 right-5 sm:top-7 sm:right-10 z-40 flex items-center gap-0.5 font-mono text-[10px] tracking-[0.18em] uppercase">
+    <button type="button" data-lang-btn="en-US" aria-pressed="true"
+      class="lang-btn px-2 py-1.5 rounded transition-colors text-[var(--accent)] hover:text-[var(--text-primary)] focus:outline-none">
+      EN
+    </button>
+    <span class="text-[var(--text-secondary)] opacity-35" aria-hidden="true">/</span>
+    <button type="button" data-lang-btn="es-PR" aria-pressed="false"
+      class="lang-btn px-2 py-1.5 rounded transition-colors text-[var(--text-secondary)] hover:text-[var(--text-primary)] focus:outline-none">
+      ES
+    </button>
+  </div>
+
+  <!-- Centered 404 Content -->
+  <main class="flex-1 flex flex-col items-center justify-center text-center py-20 max-w-xl mx-auto">
+    <a href="/" class="inline-flex items-center group focus:outline-none mb-10" aria-label="Controversia Studios">
+      <span class="inline-flex items-baseline font-display font-semibold text-sm sm:text-base tracking-[0.2em] uppercase text-[var(--text-primary)] group-hover:text-white transition-colors whitespace-nowrap leading-none">
+        <span>CONTR</span><span class="sr-only">O</span><svg class="venn-o -ml-[0.03em] mr-[0.13em]" viewBox="4.8 4.2 22.4 23.6" fill="none" aria-hidden="true">
+          <!-- Common Ground (Solid Purple Hexagon Intersection) -->
+          <polygon points="16,9.8 21.4,12.9 21.4,19.1 16,22.2 10.6,19.1 10.6,12.9" fill="#9333EA" fill-opacity="0.44"/>
+          <!-- Opposing Idea I (Solid Blue 3D Silhouette) -->
+          <polygon points="13.6,5.2 21.4,9.7 21.4,18.7 13.6,23.2 5.8,18.7 5.8,9.7" stroke="#3B82F6" stroke-width="1.35" stroke-linejoin="round"/>
+          <!-- Opposing Idea II (Solid Red 3D Silhouette) -->
+          <polygon points="18.4,8.8 26.2,13.3 26.2,22.3 18.4,26.8 10.6,22.3 10.6,13.3" stroke="#EF4444" stroke-width="1.35" stroke-linejoin="round"/>
+        </svg><span>VERSIA</span>
+      </span>
+    </a>
+
+    <p data-i18n="notFound.kicker" class="font-mono text-[10px] tracking-[0.28em] uppercase text-[var(--accent)] mb-3">
+      Error 404
+    </p>
+    <h1 data-i18n="notFound.heading" class="font-display font-semibold text-3xl sm:text-5xl tracking-[0.04em] uppercase text-[var(--text-primary)]">
+      Page Not Found
+    </h1>
+    <div class="hero-tension-rule" aria-hidden="true"></div>
+    <p data-i18n="notFound.copy" class="mt-6 font-sans font-normal text-sm sm:text-base text-[var(--text-secondary)] leading-[1.8]">
+      The page you are looking for does not exist or has been moved.
+    </p>
+    <a href="/" data-i18n-html="notFound.cta"
+      class="studio-link mt-8 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--text-primary)] hover:text-white transition-colors py-1.5 px-1">
+      Return to Studio &#8594;
+    </a>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="w-full max-w-5xl mx-auto py-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left font-mono text-[10px] tracking-[0.18em] uppercase text-[var(--text-secondary)] opacity-60">
+    <p>2026 Controversia Studios&trade;</p>
+    <p>18.3411&deg; N, 66.3168&deg; W</p>
+  </footer>
+
+  <!-- ========================================================================
+       JAVASCRIPT MODULES
+       ======================================================================== -->
+  <script defer src="js/config.js"></script>
+  <script defer src="js/modules/localization.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>

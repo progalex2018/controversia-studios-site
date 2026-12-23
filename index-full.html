@@ -6,16 +6,33 @@
   <title>Controversia Studios — Independent Video Game Studio</title>
   <meta name="description" content="Controversia Studios is an independent video game studio based in Corozal, Puerto Rico. Built on the collision of ideas that shapes better, more deliberate games." />
   <link rel="canonical" href="https://controversiastudios.com/" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#080808" />
+
+  <!-- Tab Icon / Favicon (Drop your square logo PNG into assets/icons/favicon.png) -->
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png" />
+  <!-- Optional SVG favicon: uncomment after placing assets/icons/favicon.svg -->
+  <!-- <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" /> -->
+  <link rel="apple-touch-icon" href="assets/icons/favicon.png" />
+  <link rel="manifest" href="site.webmanifest" />
 
   <!-- Open Graph / Social Sharing Metadata -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Controversia Studios" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PR" />
   <meta property="og:title" content="Controversia Studios — Independent Video Game Studio" />
   <meta property="og:description" content="Independent video game studio based in Corozal, Puerto Rico. Built on the collision of ideas that shapes better, more deliberate games." />
   <meta property="og:url" content="https://controversiastudios.com/" />
+  <!-- Swap to assets/images/og-image.png once you add a dedicated 1200x630 social preview -->
+  <meta property="og:image" content="https://controversiastudios.com/assets/images/misterios-del-ayer.png" />
+  <meta property="og:image:alt" content="Controversia Studios — Misterios del Ayer key art" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Controversia Studios — Independent Video Game Studio" />
+  <meta name="twitter:description" content="Independent video game studio based in Corozal, Puerto Rico. Built on the collision of ideas that shapes better, more deliberate games." />
+  <meta name="twitter:image" content="https://controversiastudios.com/assets/images/misterios-del-ayer.png" />
 
-  <!-- Structured Data (JSON-LD) for Google Sitelinks (Games, Studio, Contact) -->
+  <!-- Structured Data (JSON-LD) for Google Rich Results & Sitelinks (Games, Studio, Contact) -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -25,6 +42,10 @@
           "@id": "https://controversiastudios.com/#organization",
           "name": "Controversia Studios",
           "url": "https://controversiastudios.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://controversiastudios.com/assets/icons/favicon.png"
+          },
           "email": "contact@controversiastudios.com",
           "description": "Independent video game studio based in Corozal, Puerto Rico.",
           "address": {
@@ -39,17 +60,87 @@
           "@id": "https://controversiastudios.com/#website",
           "url": "https://controversiastudios.com/",
           "name": "Controversia Studios",
+          "inLanguage": ["en-US", "es-PR"],
           "publisher": { "@id": "https://controversiastudios.com/#organization" }
         },
         {
-          "@type": "SiteNavigationElement",
-          "@id": "https://controversiastudios.com/#navigation",
-          "name": ["Games", "Studio", "Contact"],
-          "url": [
-            "https://controversiastudios.com/#games",
-            "https://controversiastudios.com/#studio",
-            "https://controversiastudios.com/#contact"
+          "@type": "WebPage",
+          "@id": "https://controversiastudios.com/#webpage",
+          "url": "https://controversiastudios.com/",
+          "name": "Controversia Studios — Independent Video Game Studio",
+          "description": "Controversia Studios is an independent video game studio based in Corozal, Puerto Rico. Built on the collision of ideas that shapes better, more deliberate games.",
+          "inLanguage": ["en-US", "es-PR"],
+          "isPartOf": { "@id": "https://controversiastudios.com/#website" },
+          "about": { "@id": "https://controversiastudios.com/#organization" },
+          "hasPart": [
+            {
+              "@type": "WebPageElement",
+              "@id": "https://controversiastudios.com/#games",
+              "name": "Games",
+              "url": "https://controversiastudios.com/#games",
+              "description": "Original titles in development, including Misterios del Ayer and Dimension Drifter."
+            },
+            {
+              "@type": "WebPageElement",
+              "@id": "https://controversiastudios.com/#studio",
+              "name": "Studio",
+              "url": "https://controversiastudios.com/#studio",
+              "description": "About Controversia Studios in Corozal, Puerto Rico, and the philosophy behind our name."
+            },
+            {
+              "@type": "WebPageElement",
+              "@id": "https://controversiastudios.com/#contact",
+              "name": "Contact",
+              "url": "https://controversiastudios.com/#contact",
+              "description": "Press, publishing, collaboration, and general inquiries for Controversia Studios."
+            }
           ]
+        },
+        {
+          "@type": "ItemList",
+          "@id": "https://controversiastudios.com/#navigation",
+          "name": "Site Navigation",
+          "itemListElement": [
+            {
+              "@type": "SiteNavigationElement",
+              "position": 1,
+              "name": "Games",
+              "description": "Explore games in development at Controversia Studios.",
+              "url": "https://controversiastudios.com/#games"
+            },
+            {
+              "@type": "SiteNavigationElement",
+              "position": 2,
+              "name": "Studio",
+              "description": "Learn about Controversia Studios in Corozal, Puerto Rico.",
+              "url": "https://controversiastudios.com/#studio"
+            },
+            {
+              "@type": "SiteNavigationElement",
+              "position": 3,
+              "name": "Contact",
+              "description": "Get in touch for press, publishing, and collaborations.",
+              "url": "https://controversiastudios.com/#contact"
+            }
+          ]
+        },
+        {
+          "@type": "VideoGame",
+          "@id": "https://controversiastudios.com/#misterios-del-ayer",
+          "name": "Misterios del Ayer",
+          "url": "https://controversiastudios.com/#games",
+          "gamePlatform": "PC / Steam",
+          "author": { "@id": "https://controversiastudios.com/#organization" },
+          "publisher": { "@id": "https://controversiastudios.com/#organization" }
+        },
+        {
+          "@type": "VideoGame",
+          "@id": "https://controversiastudios.com/#dimension-drifter",
+          "name": "Dimension Drifter",
+          "url": "https://controversiastudios.com/#games",
+          "gamePlatform": "Android / iOS",
+          "author": { "@id": "https://controversiastudios.com/#organization" },
+          "publisher": { "@id": "https://controversiastudios.com/#organization" }
         }
       ]
     }
@@ -68,6 +159,8 @@
 </head>
 
 <body class="font-sans text-[var(--text-primary)] bg-[var(--bg-obsidian)]">
+
+  <a href="#main-content" data-i18n="nav.skip" class="skip-link font-mono text-[10px] tracking-[0.2em] uppercase px-4 py-2.5 rounded-lg">Skip to content</a>
 
   <!-- ========================================================================
        1. MINIMAL FIXED HEADER
@@ -92,9 +185,9 @@
       <div class="flex items-center gap-3 sm:gap-8">
         <!-- Desktop Navigation Links -->
         <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-7 font-mono text-[11px] tracking-[0.2em] uppercase text-[var(--text-secondary)]">
-          <a href="#games" data-i18n="nav.games" class="studio-link py-1 hover:text-[var(--text-primary)] transition-colors">Games</a>
-          <a href="#studio" data-i18n="nav.studio" class="studio-link py-1 hover:text-[var(--text-primary)] transition-colors">Studio</a>
-          <a href="#contact" data-i18n="nav.contact" class="studio-link py-1 hover:text-[var(--text-primary)] transition-colors">Contact</a>
+          <a href="#games" data-nav-link data-i18n="nav.games" class="studio-link py-1 hover:text-[var(--text-primary)] transition-colors">Games</a>
+          <a href="#studio" data-nav-link data-i18n="nav.studio" class="studio-link py-1 hover:text-[var(--text-primary)] transition-colors">Studio</a>
+          <a href="#contact" data-nav-link data-i18n="nav.contact" class="studio-link py-1 hover:text-[var(--text-primary)] transition-colors">Contact</a>
         </nav>
 
         <!-- EN (US) / ES (PR) Switcher -->
@@ -131,14 +224,14 @@
     <!-- Collapsible Mobile Navigation Drawer -->
     <div id="mobile-nav-drawer" class="hidden md:hidden border-t border-[var(--hairline)] bg-[var(--bg-obsidian)]/95">
       <nav aria-label="Mobile navigation" class="px-5 py-4 flex flex-col gap-1 font-mono text-xs tracking-[0.22em] uppercase">
-        <a href="#games" data-mobile-nav-link data-i18n="nav.games" class="py-3 px-3 rounded-lg text-[var(--text-secondary)] hover:text-[var(--accent)] hover:bg-white/[0.03] transition-colors">Games</a>
-        <a href="#studio" data-mobile-nav-link data-i18n="nav.studio" class="py-3 px-3 rounded-lg text-[var(--text-secondary)] hover:text-[var(--accent)] hover:bg-white/[0.03] transition-colors">Studio</a>
-        <a href="#contact" data-mobile-nav-link data-i18n="nav.contact" class="py-3 px-3 rounded-lg text-[var(--text-secondary)] hover:text-[var(--accent)] hover:bg-white/[0.03] transition-colors">Contact</a>
+        <a href="#games" data-nav-link data-mobile-nav-link data-i18n="nav.games" class="py-3 px-3 rounded-lg text-[var(--text-secondary)] hover:text-[var(--accent)] hover:bg-white/[0.03] transition-colors">Games</a>
+        <a href="#studio" data-nav-link data-mobile-nav-link data-i18n="nav.studio" class="py-3 px-3 rounded-lg text-[var(--text-secondary)] hover:text-[var(--accent)] hover:bg-white/[0.03] transition-colors">Studio</a>
+        <a href="#contact" data-nav-link data-mobile-nav-link data-i18n="nav.contact" class="py-3 px-3 rounded-lg text-[var(--text-secondary)] hover:text-[var(--accent)] hover:bg-white/[0.03] transition-colors">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <!-- ======================================================================
          2. FULL-BLEED DARK HERO WITH LOOPING BACKGROUND VIDEO
          ====================================================================== -->
@@ -332,6 +425,7 @@
     <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left font-mono text-[10px] tracking-[0.18em] uppercase text-[var(--text-secondary)]">
       <p>2026 Controversia Studios&trade;</p>
       <p class="opacity-70">18.3411&deg; N, 66.3168&deg; W</p>
+      <a href="#hero" data-i18n-html="footer.backToTop" class="studio-link hover:text-[var(--text-primary)] transition-colors py-1">Top &#8593;</a>
     </div>
   </footer>
 
@@ -378,6 +472,7 @@
   <script defer src="js/config.js"></script>
   <script defer src="js/icons.js"></script>
   <script defer src="js/modules/scroll-reveal.js"></script>
+  <script defer src="js/modules/section-nav.js"></script>
   <script defer src="js/modules/localization.js"></script>
   <script defer src="js/modules/mobile-nav.js"></script>
   <script defer src="js/modules/projects.js"></script>

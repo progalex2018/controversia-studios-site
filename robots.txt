@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://controversiastudios.com/sitemap.xml
