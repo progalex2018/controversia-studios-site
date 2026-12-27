@@ -8,10 +8,10 @@
     email: 'contact@controversiastudios.com',
 
     studioChannels: [
-      { label: 'Steam', url: 'https://store.steampowered.com/' },
-      { label: 'Instagram', url: 'https://instagram.com/' },
-      { label: 'X', url: 'https://x.com/' },
-      { label: 'TikTok', url: 'https://tiktok.com/' },
+      // { label: 'Steam', url: 'https://store.steampowered.com/' },
+      { label: 'Instagram', url: 'https://www.instagram.com/controversiastudios?evlk=MWFrcGg0cjVmdXBrYw==' },
+      { label: 'X', url: 'https://x.com/controversiastd' },
+      { label: 'TikTok', url: 'https://www.tiktok.com/@controversia.studios?_r=1&_t=ZP-9CYd3Hfc6tr' },
     ],
 
     // Replace `src` with your own looping showreel (e.g., "assets/videos/studio-showreel.mp4")
@@ -23,18 +23,18 @@
     projects: [
       {
         id: 'project-01',
-        thumbnail: 'assets/images/misterios-del-ayer.png',
+        thumbnail: 'assets/images/misterios-del-encanto.png',
         thumbnailFallback: 'https://placehold.co/1200x675/111111/D4D4D4?text=Project+01+%E2%80%94+In+Production',
         thumbnailAlt: {
-          'en-US': 'Misterios del Ayer key art thumbnail',
-          'es-PR': 'Miniatura del arte principal de Misterios del Ayer',
+          'en-US': 'Misterios del Encanto key art thumbnail',
+          'es-PR': 'Miniatura del arte principal de Misterios del Encanto',
         },
         telemetry: {
           code: 'PRJ-01',
           status: { 'en-US': 'In Production', 'es-PR': 'En Producción' },
           platforms: 'PC / Steam',
         },
-        title: { 'en-US': 'Misterios del Ayer', 'es-PR': 'Misterios del Ayer' },
+        title: { 'en-US': 'Misterios del Encanto', 'es-PR': 'Misterios del Encanto' },
         genre: {
           'en-US': 'Unannounced Debut Title',
           'es-PR': 'Título Debut Sin Anunciar',
@@ -45,69 +45,68 @@
           'es-PR':
             'Nuestro título debut original, actualmente en producción activa en Corozal, Puerto Rico. Construido sobre mecánicas precisas, tensión atmosférica y decisiones significativas.',
         },
-        // Replace with your own reveal trailer URL (e.g., "assets/videos/project-01-teaser.mp4")
-        teaserVideoUrl: '',
+        teaserVideoUrl: 'assets/videos/puerto-rico.mp4',
         teaserHeadline: {
           'en-US': 'Reveal Trailer Coming Soon',
           'es-PR': 'Tráiler de Revelación Muy Pronto',
         },
         teaserCopy: {
           'en-US':
-            'Footage from Misterios del Ayer is currently under wraps. Follow its dedicated channels for the first gameplay look and development updates.',
+            'Footage from Misterios del Encanto is currently under wraps. Follow its dedicated channels for the first gameplay look and development updates.',
           'es-PR':
-            'El material de Misterios del Ayer sigue bajo reserva. Sigue sus canales dedicados para el primer vistazo de jugabilidad y actualizaciones.',
+            'El material de Misterios del Encanto sigue bajo reserva. Sigue sus canales dedicados para el primer vistazo de jugabilidad y actualizaciones.',
         },
         channels: [
-          { label: 'Steam', url: 'https://store.steampowered.com/' },
-          { label: 'Instagram', url: 'https://instagram.com/' },
+          // { label: 'Steam', url: 'https://store.steampowered.com/' },
+          { label: 'Instagram', url: 'https://www.instagram.com/controversiastudios?evlk=MWFrcGg0cjVmdXBrYw==' },
           // { label: 'X', url: 'https://x.com/' },
-          { label: 'TikTok', url: 'https://tiktok.com/' },
+          { label: 'TikTok', url: 'https://www.tiktok.com/@controversia.studios?_r=1&_t=ZP-9CYd3Hfc6tr' },
         ],
       },
-      {
-        id: 'project-02',
-        thumbnail: 'assets/images/project-02.png',
-        thumbnailFallback: 'https://placehold.co/1200x675/111111/D4D4D4?text=Project+02+%E2%80%94+In+Production',
-        thumbnailAlt: {
-          'en-US': 'Dimension Drifter key art thumbnail',
-          'es-PR': 'Miniatura del arte principal de Dimension Drifter',
-        },
-        telemetry: {
-          code: 'PRJ-02',
-          status: { 'en-US': 'Pre-Production', 'es-PR': 'En Pre-Producción' },
-          platforms: 'Android / iOS',
-        },
-        title: { 'en-US': 'Dimension Drifter', 'es-PR': 'Dimension Drifter' },
-        genre: {
-          'en-US': 'Unannounced Title',
-          'es-PR': 'Título Sin Anunciar',
-        },
-        description: {
-          'en-US':
-            'Our second original title, currently in pre-production in Corozal, Puerto Rico. Built around fast-paced gameplay, casual engagement, and immersive worlds.',
-          'es-PR':
-            'Nuestro segundo título original, actualmente en pre-producción en Corozal, Puerto Rico. Construido sobre jugabilidad rápida, compromiso casual y mundos inmersivos.',
-        },
-        // Replace with your own reveal trailer URL (e.g., "assets/videos/project-02-teaser.mp4")
-        teaserVideoUrl: '',
-        teaserHeadline: {
-          'en-US': 'Reveal Trailer Coming Soon',
-          'es-PR': 'Tráiler de Revelación Muy Pronto',
-        },
-        teaserCopy: {
-          'en-US':
-            'Footage from Dimension Drifter is currently under wraps. Follow its dedicated channels for the first gameplay look and development updates.',
-          'es-PR':
-            'El material de Dimension Drifter sigue bajo reserva. Sigue sus canales dedicados para el primer vistazo de jugabilidad y actualizaciones.',
-        },
-        channels: [
-          // { label: 'Google Play', url: 'https://play.google.com/' },
-          // { label: 'App Store', url: 'https://www.apple.com/app-store/' },
-          { label: 'Instagram', url: 'https://instagram.com/' },
-          // { label: 'X', url: 'https://x.com/' },
-          { label: 'TikTok', url: 'https://tiktok.com/' },
-        ],
-      },
+      // {
+      //   id: 'project-02',
+      //   thumbnail: 'assets/images/project-02.png',
+      //   thumbnailFallback: 'https://placehold.co/1200x675/111111/D4D4D4?text=Project+02+%E2%80%94+In+Production',
+      //   thumbnailAlt: {
+      //     'en-US': 'Dimension Drifter key art thumbnail',
+      //     'es-PR': 'Miniatura del arte principal de Dimension Drifter',
+      //   },
+      //   telemetry: {
+      //     code: 'PRJ-02',
+      //     status: { 'en-US': 'Pre-Production', 'es-PR': 'En Pre-Producción' },
+      //     platforms: 'Android / iOS',
+      //   },
+      //   title: { 'en-US': 'Dimension Drifter', 'es-PR': 'Dimension Drifter' },
+      //   genre: {
+      //     'en-US': 'Unannounced Title',
+      //     'es-PR': 'Título Sin Anunciar',
+      //   },
+      //   description: {
+      //     'en-US':
+      //       'Our second original title, currently in pre-production in Corozal, Puerto Rico. Built around fast-paced gameplay, casual engagement, and immersive worlds.',
+      //     'es-PR':
+      //       'Nuestro segundo título original, actualmente en pre-producción en Corozal, Puerto Rico. Construido sobre jugabilidad rápida, compromiso casual y mundos inmersivos.',
+      //   },
+      //   // Replace with your own reveal trailer URL (e.g., "assets/videos/project-02-teaser.mp4")
+      //   teaserVideoUrl: '',
+      //   teaserHeadline: {
+      //     'en-US': 'Reveal Trailer Coming Soon',
+      //     'es-PR': 'Tráiler de Revelación Muy Pronto',
+      //   },
+      //   teaserCopy: {
+      //     'en-US':
+      //       'Footage from Dimension Drifter is currently under wraps. Follow its dedicated channels for the first gameplay look and development updates.',
+      //     'es-PR':
+      //       'El material de Dimension Drifter sigue bajo reserva. Sigue sus canales dedicados para el primer vistazo de jugabilidad y actualizaciones.',
+      //   },
+      //   channels: [
+      //     // { label: 'Google Play', url: 'https://play.google.com/' },
+      //     // { label: 'App Store', url: 'https://www.apple.com/app-store/' },
+      //     { label: 'Instagram', url: 'https://instagram.com/' },
+      //     // { label: 'X', url: 'https://x.com/' },
+      //     { label: 'TikTok', url: 'https://tiktok.com/' },
+      //   ],
+      // },
     ],
 
     // Add or remove team members freely; the grid adapts automatically.
@@ -177,7 +176,7 @@
           'contact.kicker': 'Inquiries',
           'contact.heading': 'Contact',
           'contact.copy':
-            'For press, publishing, collaborations, or general inquiries, reach out directly by email or follow our studio channels.',
+            'For press, publishing, collaborations, or general inquiries, follow our studio channels.',
           'contact.copyTitle': 'Click to copy email address',
           'contact.copied': 'Copied',
           'contact.copyHint': 'Click email address to copy',
@@ -224,7 +223,7 @@
           'contact.kicker': 'Consultas',
           'contact.heading': 'Contacto',
           'contact.copy':
-            'Para prensa, publicación, colaboraciones o consultas generales, escríbenos directamente por correo o sigue los canales del estudio.',
+            'Para prensa, publicación, colaboraciones o consultas generales, sigue los canales del estudio.',
           'contact.copyTitle': 'Haz clic para copiar el correo electrónico',
           'contact.copied': 'Copiado',
           'contact.copyHint': 'Haz clic en el correo para copiar',

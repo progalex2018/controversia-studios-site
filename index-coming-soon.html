@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en-US" class="scroll-smooth" data-meta-title-key="comingSoon.metaTitle" data-meta-desc-key="comingSoon.metaDesc">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Controversia Studios — Coming Soon</title>
+  <meta name="description" content="Controversia Studios is an independent video game studio based in Corozal, Puerto Rico. Our website is coming soon." />
+  <link rel="canonical" href="https://controversiastudios.com/" />
+
+  <!-- Open Graph / Social Sharing Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Controversia Studios" />
+  <meta property="og:title" content="Controversia Studios — Coming Soon" />
+  <meta property="og:description" content="Independent video game studio based in Corozal, Puerto Rico. Our website is coming soon." />
+  <meta property="og:url" content="https://controversiastudios.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://controversiastudios.com/#organization",
+          "name": "Controversia Studios",
+          "url": "https://controversiastudios.com/",
+          "email": "contact@controversiastudios.com",
+          "description": "Independent video game studio based in Corozal, Puerto Rico.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Corozal",
+            "addressRegion": "PR",
+            "addressCountry": "US"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://controversiastudios.com/#website",
+          "url": "https://controversiastudios.com/",
+          "name": "Controversia Studios",
+          "publisher": { "@id": "https://controversiastudios.com/#organization" }
+        }
+      ]
+    }
+  </script>
+
+  <!-- Google Fonts: Game-Studio Geometric Display, Clean UI Sans, Technical Monospace -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+
+  <!-- Studio Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body class="font-sans text-[var(--text-primary)] bg-[var(--bg-obsidian)] min-h-screen min-h-[100svh] flex flex-col">
+
+  <!-- ========================================================================
+       1. MINIMAL FLOATING LANGUAGE SWITCHER
+       ======================================================================== -->
+  <div role="group" aria-label="Language switcher"
+    class="fixed top-5 right-5 sm:top-7 sm:right-10 z-40 flex items-center gap-0.5 font-mono text-[10px] tracking-[0.18em] uppercase">
+    <button type="button" data-lang-btn="en-US" aria-pressed="true"
+      class="lang-btn px-2 py-1.5 rounded transition-colors text-[var(--accent)] hover:text-[var(--text-primary)] focus:outline-none">
+      EN
+    </button>
+    <span class="text-[var(--text-secondary)] opacity-35" aria-hidden="true">/</span>
+    <button type="button" data-lang-btn="es-PR" aria-pressed="false"
+      class="lang-btn px-2 py-1.5 rounded transition-colors text-[var(--text-secondary)] hover:text-[var(--text-primary)] focus:outline-none">
+      ES
+    </button>
+  </div>
+
+  <main class="flex-1 flex flex-col">
+    <!-- ======================================================================
+         2. FULL-BLEED COMING SOON HERO WITH LOOPING BACKGROUND VIDEO
+         ====================================================================== -->
+    <section id="hero" class="relative flex-1 min-h-screen min-h-[100svh] bg-[var(--bg-obsidian)] text-[var(--text-primary)] flex flex-col px-4 sm:px-10 pt-24 sm:pt-28 pb-[max(1.75rem,env(safe-area-inset-bottom))] overflow-hidden">
+      <!-- Looping Background Video Stage + Procedural Fallback Canvas -->
+      <div id="hero-reel-stage" class="hero-reel-fallback absolute inset-0 z-0 overflow-hidden pointer-events-none" aria-hidden="true">
+        <canvas id="hero-reel-fallback-canvas" class="absolute inset-0 w-full h-full opacity-90"></canvas>
+        <!-- src assigned once in HeroVideoModule.init() after listeners are bound -->
+        <video id="hero-bg-video" class="hero-reel-video" autoplay muted playsinline loop preload="metadata"></video>
+        <!-- Cinematic Scrim for Razor-Sharp Title Legibility -->
+        <div class="hero-reel-scrim absolute inset-0"></div>
+      </div>
+
+      <!-- Subtle Radial Vignette for Editorial Contrast -->
+      <div class="hero-vignette pointer-events-none absolute inset-0 z-[1]" aria-hidden="true"></div>
+
+      <!-- Centered Coming Soon Content -->
+      <div class="relative z-10 my-auto py-8 text-center w-full max-w-3xl mx-auto flex flex-col items-center">
+        <!-- Studio Discipline Eyebrow -->
+        <p data-i18n="hero.eyebrow" class="font-mono text-[10px] sm:text-[11px] tracking-[0.26em] sm:tracking-[0.3em] uppercase text-[var(--text-secondary)] mb-5 sm:mb-8">
+          Independent Game Studio &middot; Puerto Rico
+        </p>
+
+        <!-- Static Studio Title with Venn Diagram as the Second "O" -->
+        <div class="py-1">
+          <h1 class="hero-title-shadow font-display font-semibold uppercase leading-none select-none">
+            <span class="inline-flex items-baseline justify-center pl-[0.12em] sm:pl-[0.16em] text-[1.75rem] sm:text-5xl md:text-6xl lg:text-[4.65rem] tracking-[0.12em] sm:tracking-[0.16em] text-[var(--text-primary)] whitespace-nowrap">
+              <span>CONTR</span><span class="sr-only">O</span><svg class="venn-o venn-hero-glow -ml-[0.025em] mr-[0.07em] sm:mr-[0.1em]" viewBox="4.8 4.2 22.4 23.6" fill="none" aria-hidden="true">
+                <!-- Common Ground (Solid Purple Hexagon Intersection) -->
+                <polygon points="16,9.8 21.4,12.9 21.4,19.1 16,22.2 10.6,19.1 10.6,12.9" fill="#9333EA" fill-opacity="0.44"/>
+                <!-- Opposing Idea I (Solid Blue 3D Silhouette) -->
+                <polygon points="13.6,5.2 21.4,9.7 21.4,18.7 13.6,23.2 5.8,18.7 5.8,9.7" stroke="#3B82F6" stroke-width="1.2" stroke-linejoin="round"/>
+                <!-- Opposing Idea II (Solid Red 3D Silhouette) -->
+                <polygon points="18.4,8.8 26.2,13.3 26.2,22.3 18.4,26.8 10.6,22.3 10.6,13.3" stroke="#EF4444" stroke-width="1.2" stroke-linejoin="round"/>
+              </svg><span>VERSIA</span>
+            </span>
+            <span class="block font-display font-medium pl-[0.42em] sm:pl-[0.52em] text-xs sm:text-xl md:text-2xl tracking-[0.42em] sm:tracking-[0.52em] text-[var(--text-secondary)] mt-3.5 sm:mt-4 whitespace-nowrap">STUDIOS</span>
+          </h1>
+
+          <!-- Minimal Opposing Hairline -->
+          <div class="hero-tension-rule" aria-hidden="true"></div>
+        </div>
+
+        <!-- Coming Soon Editorial Label -->
+        <p data-i18n="comingSoon.badge" class="mt-7 font-mono text-[11px] sm:text-xs tracking-[0.34em] uppercase text-[var(--accent)]">
+          Coming Soon
+        </p>
+      </div>
+
+      <!-- Minimal In-Flow Footer -->
+      <footer class="relative z-10 w-full max-w-5xl mx-auto pt-6 mt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left font-mono text-[10px] tracking-[0.18em] uppercase text-[var(--text-secondary)] opacity-60">
+        <p>2026 Controversia Studios&trade;</p>
+        <p>18.3411&deg; N, 66.3168&deg; W</p>
+      </footer>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       JAVASCRIPT MODULES
+       ======================================================================== -->
+  <script defer src="js/config.js"></script>
+  <script defer src="js/modules/localization.js"></script>
+  <script defer src="js/modules/hero-video.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>

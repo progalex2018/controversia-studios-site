@@ -8,9 +8,9 @@
   "theme_color": "#080808",
   "icons": [
     {
-      "src": "assets/icons/favicon.png",
+      "src": "assets/images/studio_logo_emblem.svg",
       "sizes": "any",
-      "type": "image/png"
+      "type": "image/svg+xml"
     }
   ]
 }
