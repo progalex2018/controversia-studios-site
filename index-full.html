@@ -12,8 +12,8 @@
   <meta name="theme-color" content="#080808" />
 
   <!-- Tab Icon / Favicon -->
-  <link rel="icon" type="image/svg+xml" href="assets/images/studio_logo_emblem.svg" />
-  <link rel="apple-touch-icon" href="assets/images/studio_logo_emblem.svg" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/studio_logo_transparent.svg" />
+  <link rel="apple-touch-icon" href="assets/images/studio_logo_transparent.svg" />
   <link rel="manifest" href="site.webmanifest" />
 
   <!-- Open Graph / Social Sharing Metadata -->
@@ -46,7 +46,7 @@
           "url": "https://controversiastudios.com/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://controversiastudios.com/assets/images/studio_logo_emblem.svg"
+            "url": "https://controversiastudios.com/assets/images/studio_logo_transparent.svg"
           },
           "email": "contact@controversiastudios.com",
           "description": "Independent video game studio based in Corozal, Puerto Rico.",
@@ -175,7 +175,7 @@
     <div class="max-w-5xl mx-auto px-5 sm:px-10 h-16 sm:h-20 flex items-center justify-between gap-3">
       <!-- Studio Emblem -->
       <a href="#hero" class="inline-flex items-center group focus:outline-none py-1" aria-label="Controversia Studios">
-        <img src="assets/images/studio_logo_emblem.svg" alt="Controversia Studios" width="1236" height="846"
+        <img src="assets/images/studio_logo_transparent.svg" alt="Controversia Studios" width="1236" height="846"
           decoding="async"
           class="h-10 sm:h-12 w-auto object-contain opacity-90 group-hover:opacity-100 transition-opacity" />
       </a>
@@ -270,7 +270,7 @@
         <!-- Studio Hero Wordmark Logo -->
         <div>
           <h1 class="hero-title-shadow hero-logo-fade flex justify-center select-none">
-            <img src="assets/images/studio_logo.svg" alt="Controversia Studios" width="1184" height="476"
+            <img src="assets/images/studio_name_transparent.svg" alt="Controversia Studios" width="1184" height="476"
               fetchpriority="high" decoding="sync"
               class="w-full max-w-[360px] sm:max-w-[560px] md:max-w-[720px] lg:max-w-[880px] xl:max-w-[960px] max-h-[55vh] h-auto object-contain" />
           </h1>
@@ -340,8 +340,7 @@
               Controversia Studios is an independent game studio based in Corozal, Puerto Rico.
             </p>
             <p data-i18n="studio.p2">
-              We build focused, atmospheric games where gameplay systems and worldbuilding constantly push against each
-              other—creating tense, responsive experiences that stay with players long after the credits roll.
+              We craft atmospheric, systems-driven worlds unbound by genre. Driven by curiosity and technical craft, we build experiences designed to leave a lasting “mancha de plátano”.
             </p>
           </div>
 
@@ -354,18 +353,23 @@
               </p>
               <p data-i18n="studio.nameCopy"
                 class="font-sans font-normal text-xs sm:text-sm text-[var(--text-secondary)] leading-[1.8]">
-                To us, controversia is the productive collision of ideas—challenging conventions, pitting opposing
+                To us, controversia is the productive collision of ideas, pitting opposing
                 perspectives against one another, and using creative friction to forge stronger mechanics, worlds, and
                 games.
               </p>
             </div>
 
-            <!-- Corozal Coordinates -->
-            <div class="pt-5 border-t border-[var(--hairline)] flex flex-col">
-              <span class="font-mono text-[10px] tracking-[0.2em] uppercase text-[var(--text-primary)]">Corozal,
-                Puerto Rico</span>
-              <span class="font-mono text-[10px] tracking-[0.16em] text-[var(--text-secondary)] mt-0.5">18.3411&deg;
-                N, 66.3168&deg; W</span>
+            <!-- Studio Emblem & Corozal Coordinates -->
+            <div class="pt-5 border-t border-[var(--hairline)] flex items-center gap-4">
+              <img src="assets/images/studio_logo_transparent.svg" alt="" width="1236" height="846"
+                loading="lazy" decoding="async" aria-hidden="true"
+                class="h-10 sm:h-11 w-auto shrink-0 object-contain opacity-90" />
+              <div class="flex flex-col">
+                <span class="font-mono text-[10px] tracking-[0.2em] uppercase text-[var(--text-primary)]">Corozal,
+                  Puerto Rico</span>
+                <span class="font-mono text-[10px] tracking-[0.16em] text-[var(--text-secondary)] mt-0.5">18.3411&deg;
+                  N, 66.3168&deg; W</span>
+              </div>
             </div>
           </div>
         </div>

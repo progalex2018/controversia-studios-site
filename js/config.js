@@ -167,10 +167,10 @@
           'studio.heading': 'Studio',
           'studio.p1': 'Controversia Studios is an independent game studio based in Corozal, Puerto Rico.',
           'studio.p2':
-            'We build focused, atmospheric games where gameplay systems and worldbuilding constantly push against each other—creating tense, responsive experiences that stay with players long after the credits roll.',
+            'We craft atmospheric, systems-driven worlds unbound by genre. Driven by curiosity and technical craft, we build experiences designed to leave a lasting “mancha de plátano”.',
           'studio.nameKicker': 'On the Name',
           'studio.nameCopy':
-            'To us, controversia is the productive collision of ideas—challenging conventions, pitting opposing perspectives against one another, and using creative friction to forge stronger mechanics, worlds, and games.',
+            'To us, controversia is the productive collision of ideas, pitting opposing perspectives against one another, and using creative friction to forge stronger mechanics, worlds, and games.',
           'studio.teamKicker': 'Crew',
           'studio.teamHeading': 'The Team',
           'contact.kicker': 'Inquiries',
@@ -183,7 +183,7 @@
           'comingSoon.metaTitle': 'Controversia Studios — Coming Soon',
           'comingSoon.metaDesc':
             'Controversia Studios is an independent video game studio based in Corozal, Puerto Rico. Our website is coming soon.',
-          'comingSoon.badge': 'Coming Soon',
+          'comingSoon.badge': 'Reveal Trailer Coming Soon',
           'comingSoon.copy':
             'Our website is currently in development. Original games are taking shape in Corozal, Puerto Rico—follow our channels or reach out directly for inquiries.',
           'nav.skip': 'Skip to content',
@@ -214,10 +214,10 @@
           'studio.heading': 'Estudio',
           'studio.p1': 'Controversia Studios es un estudio independiente de videojuegos basado en Corozal, Puerto Rico.',
           'studio.p2':
-            'Creamos juegos enfocados y atmosféricos donde las mecánicas y el mundo se desafían mutuamente, dando vida a experiencias tensas y memorables que se quedan con el jugador mucho después de los créditos.',
+            'Creamos mundos atmosféricos impulsados por sistemas, sin limitaciones de género. Impulsados por la curiosidad y la destreza técnica, construimos experiencias diseñadas para dejar una “mancha de plátano” duradera.',
           'studio.nameKicker': 'Sobre el Nombre',
           'studio.nameCopy':
-            'Para nosotros, la controversia es el choque productivo de ideas: cuestionar convenciones, enfrentar perspectivas opuestas y usar la fricción creativa para forjar mejores mecánicas, mundos y juegos.',
+            'Para nosotros, la controversia es el choque productivo de ideas, enfrentar perspectivas opuestas y usar la fricción creativa para forjar mejores mecánicas, mundos y juegos.',
           'studio.teamKicker': 'Equipo',
           'studio.teamHeading': 'El Equipo',
           'contact.kicker': 'Consultas',
@@ -230,7 +230,7 @@
           'comingSoon.metaTitle': 'Controversia Studios — Próximamente',
           'comingSoon.metaDesc':
             'Controversia Studios es un estudio independiente de videojuegos basado en Corozal, Puerto Rico. Nuestro sitio web estará disponible muy pronto.',
-          'comingSoon.badge': 'Próximamente',
+          'comingSoon.badge': 'Revelación del Tráiler Muy Pronto',
           'comingSoon.copy':
             'Nuestro sitio web está actualmente en desarrollo. Juegos originales toman forma en Corozal, Puerto Rico—sigue nuestros canales o escríbenos directamente para consultas.',
           'nav.skip': 'Ir al contenido',
