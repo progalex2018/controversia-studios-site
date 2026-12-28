@@ -10,6 +10,8 @@
 
   <!-- Tab Icon / Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/images/studio_logo_emblem.svg" />
+  <link rel="apple-touch-icon" href="assets/images/studio_logo_emblem.svg" />
+  <link rel="manifest" href="site.webmanifest" />
 
   <!-- Google Fonts: Game-Studio Geometric Display, Clean UI Sans, Technical Monospace -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -23,57 +25,77 @@
   <script src="js/tailwind-config.js"></script>
 
   <!-- Studio Styles -->
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=4" />
 </head>
 
-<body
-  class="font-sans text-[var(--text-primary)] bg-[var(--bg-obsidian)] min-h-screen min-h-[100svh] flex flex-col px-5 sm:px-10">
+<body class="font-sans text-[var(--text-primary)] bg-[var(--bg-obsidian)] min-h-screen min-h-[100svh] flex flex-col">
 
-  <!-- Minimal Floating Language Switcher -->
-  <div role="group" aria-label="Language switcher"
-    class="fixed top-5 right-5 sm:top-7 sm:right-10 z-40 flex items-center gap-0.5 font-mono text-[10px] tracking-[0.18em] uppercase">
-    <button type="button" data-lang-btn="en-US" aria-pressed="true"
-      class="lang-btn px-2 py-1.5 rounded transition-colors text-[var(--accent)] hover:text-[var(--text-primary)] focus:outline-none">
-      EN
-    </button>
-    <span class="text-[var(--text-secondary)] opacity-35" aria-hidden="true">/</span>
-    <button type="button" data-lang-btn="es-PR" aria-pressed="false"
-      class="lang-btn px-2 py-1.5 rounded transition-colors text-[var(--text-secondary)] hover:text-[var(--text-primary)] focus:outline-none">
-      ES
-    </button>
-  </div>
+  <a href="#main-content" data-i18n="nav.skip"
+    class="skip-link font-mono text-[10px] tracking-[0.2em] uppercase px-4 py-2.5 rounded-lg">Skip to content</a>
+
+  <!-- ========================================================================
+       1. MINIMAL FIXED HEADER
+       ======================================================================== -->
+  <header
+    class="fixed top-0 inset-x-0 z-40 bg-[var(--bg-header)] md:backdrop-blur-md border-b border-[var(--hairline)]">
+    <div class="max-w-5xl mx-auto px-5 sm:px-10 h-16 sm:h-20 flex items-center justify-between gap-3">
+      <!-- Studio Emblem -->
+      <a href="/" class="inline-flex items-center group focus:outline-none py-1" aria-label="Controversia Studios">
+        <img src="assets/images/studio_logo_emblem.svg" alt="Controversia Studios" width="1236" height="846"
+          decoding="async"
+          class="h-10 sm:h-12 w-auto object-contain opacity-90 group-hover:opacity-100 transition-opacity" />
+      </a>
+
+      <!-- EN (US) / ES (PR) Switcher -->
+      <div role="group" aria-label="Language switcher"
+        class="flex items-center gap-0.5 font-mono text-[10px] tracking-[0.18em] uppercase">
+        <button type="button" data-lang-btn="en-US" aria-pressed="true"
+          class="lang-btn px-2 py-1.5 rounded transition-colors text-[var(--accent)] hover:text-[var(--text-primary)] focus:outline-none">
+          EN
+        </button>
+        <span class="text-[var(--text-secondary)] opacity-35" aria-hidden="true">/</span>
+        <button type="button" data-lang-btn="es-PR" aria-pressed="false"
+          class="lang-btn px-2 py-1.5 rounded transition-colors text-[var(--text-secondary)] hover:text-[var(--text-primary)] focus:outline-none">
+          ES
+        </button>
+      </div>
+    </div>
+  </header>
 
   <!-- Centered 404 Content -->
-  <main class="flex-1 flex flex-col items-center justify-center text-center py-20 max-w-xl mx-auto">
-    <a href="/" class="inline-flex items-center group focus:outline-none mb-10" aria-label="Controversia Studios">
-      <img src="assets/images/studio_logo_emblem.svg" alt="Controversia Studios" width="1236" height="846"
-        decoding="async"
-        class="h-8 sm:h-9 w-auto object-contain opacity-90 group-hover:opacity-100 transition-opacity" />
-    </a>
+  <main id="main-content"
+    class="relative flex-1 flex flex-col items-center justify-center px-5 sm:px-10 pt-24 pb-16 overflow-hidden hero-reel-fallback">
+    <!-- Subtle Radial Vignette for Editorial Contrast -->
+    <div class="hero-vignette pointer-events-none absolute inset-0 z-0" aria-hidden="true"></div>
 
-    <p data-i18n="notFound.kicker" class="font-mono text-[10px] tracking-[0.28em] uppercase text-[var(--accent)] mb-3">
-      Error 404
-    </p>
-    <h1 data-i18n="notFound.heading"
-      class="font-display font-semibold text-3xl sm:text-5xl tracking-[0.04em] uppercase text-[var(--text-primary)]">
-      Page Not Found
-    </h1>
-    <div class="hero-tension-rule" aria-hidden="true"></div>
-    <p data-i18n="notFound.copy"
-      class="mt-6 font-sans font-normal text-sm sm:text-base text-[var(--text-secondary)] leading-[1.8]">
-      The page you are looking for does not exist or has been moved.
-    </p>
-    <a href="/" data-i18n-html="notFound.cta"
-      class="studio-link mt-8 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--text-primary)] hover:text-white transition-colors py-1.5 px-1">
-      Return to Studio &#8594;
-    </a>
+    <div class="relative z-10 text-center max-w-xl mx-auto">
+      <p data-i18n="notFound.kicker"
+        class="font-mono text-[10px] tracking-[0.28em] uppercase text-[var(--accent)] mb-3">
+        Error 404
+      </p>
+      <h1 data-i18n="notFound.heading"
+        class="font-display font-semibold text-3xl sm:text-5xl tracking-[0.04em] uppercase text-[var(--text-primary)]">
+        Page Not Found
+      </h1>
+      <div class="hero-tension-rule" aria-hidden="true"></div>
+      <p data-i18n="notFound.copy"
+        class="mt-6 font-sans font-normal text-sm sm:text-base text-[var(--text-secondary)] leading-[1.8]">
+        The page you are looking for does not exist or has been moved.
+      </p>
+      <a href="/" data-i18n-html="notFound.cta"
+        class="studio-link mt-8 font-mono text-[11px] tracking-[0.22em] uppercase text-[var(--text-primary)] hover:text-white transition-colors py-1.5 px-1">
+        Return to Studio &#8594;
+      </a>
+    </div>
   </main>
 
   <!-- Minimal Footer -->
-  <footer
-    class="w-full max-w-5xl mx-auto py-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left font-mono text-[10px] tracking-[0.18em] uppercase text-[var(--text-secondary)] opacity-60">
-    <p>2026 Controversia Studios&trade;</p>
-    <p>18.3411&deg; N, 66.3168&deg; W</p>
+  <footer class="border-t border-[var(--hairline)] py-8 px-5 sm:px-10 pb-[max(2rem,env(safe-area-inset-bottom))]">
+    <div
+      class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left font-mono text-[10px] tracking-[0.18em] uppercase text-[var(--text-secondary)] opacity-60">
+      <p>2026 Controversia Studios&trade;</p>
+      <p>18.3411&deg; N, 66.3168&deg; W</p>
+    </div>
   </footer>
 
   <!-- ========================================================================

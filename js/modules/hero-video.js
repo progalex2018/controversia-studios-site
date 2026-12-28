@@ -47,7 +47,6 @@
       let usingFallback = false;
 
       const onVideoReady = () => {
-        video.classList.add('is-active');
         this.tryPlayVideo();
       };
 
@@ -83,7 +82,7 @@
     },
 
     tryPlayVideo() {
-      if (!this.video || !this.isHeroVisible || document.hidden) return;
+      if (!this.video || !this.isHeroVisible || document.hidden || !this.video.paused) return;
       const p = this.video.play();
       if (p && typeof p.catch === 'function') {
         p.catch(() => {
